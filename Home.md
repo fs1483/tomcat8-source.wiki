@@ -12,6 +12,7 @@ context.addServletContainerInitializer(new JasperInitializer(), null);
 
 IDEA 配置：
 Main class:org.apache.catalina.startup.Bootstrap
+
 VM options:
 -Dcatalina.home=D:\project\source\apache-tomcat-8.0.11-src
 -Dcatalina.base=D:\project\source\apache-tomcat-8.0.11-src
